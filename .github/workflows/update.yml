@@ -1,0 +1,42 @@
+name: 채용공고 업데이트
+
+on:
+  schedule:
+    # 하루 7번 실행. GitHub는 UTC 기준이라 한국시간으로는
+    # 06:17, 09:17, 12:17, 15:17, 18:17, 21:17, 00:17 (몇 분 늦어질 수 있음)
+    - cron: "17 0,3,6,9,12,15,21 * * *"
+  workflow_dispatch:   # Actions 탭에서 [Run workflow] 버튼으로 바로 실행 가능
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: 공고 수집 · 알림
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python fetch_jobs.py
+
+      - name: 결과 저장
+        run: |
+          git config user.name "jobs-bot"
+          git config user.email "jobs-bot@users.noreply.github.com"
+          git add docs/jobs.json data/seen.json
+          git diff --cached --quiet || git commit -m "채용공고 업데이트 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git push
