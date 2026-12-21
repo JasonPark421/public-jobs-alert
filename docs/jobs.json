@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 06:53",
- "count": 398,
+ "updated": "2026-12-21 10:34",
+ "count": 399,
  "jobs": [
   {
    "sn": 308091,
@@ -14007,7 +14007,7 @@
    }
   },
   {
-   "sn": 308203,
+   "sn": 308213,
    "기관명": "전쟁기념사업회",
    "공고제목": "전쟁기념사업회 2026-4차 직원 채용 공고",
    "고용형태": "무기계약직",
@@ -14021,9 +14021,9 @@
    "접수마감": "2027-01-02",
    "청년인턴": false,
    "신입": true,
-   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308203",
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308213",
    "기관원문": "http://www.warmemo.or.kr",
-   "처음발견": "2026-12-18 16:05",
+   "처음발견": "2026-12-21 10:34",
    "상세": {
     "지원자격": "분야별 조건이 상이하므로 홈페이지 공고문 필히 참조",
     "전형절차": "1차 서류전형\r\n2차 면접전형",
@@ -14031,29 +14031,29 @@
     "우대조건": "분야별 조건이 상이하므로 홈페이지 공고문 필히 참조",
     "첨부파일": [
      {
-      "이름": "1. 2026-4차 직원 채용 공고문.hwp",
-      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095463",
-      "유형": "A"
-     },
-     {
       "이름": "3. 2026-4차 입사지원서.hwp",
-      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095464",
+      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095567",
       "유형": "B"
      },
      {
       "이름": "2. NCS 직무기술서.hwp",
-      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095465",
+      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095568",
       "유형": "C"
      },
      {
       "이름": "4. 2026-4차 경력증명(확인)서.hwp",
-      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095466",
+      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095569",
       "유형": "Z"
      },
      {
       "이름": "5. 2026-4차 채용서류반환청구서.hwp",
-      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095467",
+      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095570",
       "유형": "Z"
+     },
+     {
+      "이름": "1. 2026-4차 직원 채용 공고문.hwp",
+      "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095571",
+      "유형": "A"
      }
     ]
    }
@@ -14185,6 +14185,58 @@
       "이름": "(보건직) 직무 기술서.hwp",
       "주소": "https://www.alio.go.kr/download/download.json?fileNo=3095454",
       "유형": "C"
+     }
+    ]
+   }
+  },
+  {
+   "sn": 308110,
+   "기관명": "국민건강보험공단 일산병원",
+   "공고제목": "2026년 12월 기간제근로자 모집공고(간호직, 보건직, 사무직, 약무직, 기능직)",
+   "고용형태": "비정규직",
+   "채용구분": "신입+경력",
+   "근무지역": "경기",
+   "학력": "학력무관",
+   "직무분야": "보건.의료",
+   "채용인원": 13,
+   "대체인력": true,
+   "접수시작": "2026-12-21",
+   "접수마감": "2027-01-04",
+   "청년인턴": false,
+   "신입": true,
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308110",
+   "기관원문": "https://nhimc.recruiter.co.kr",
+   "처음발견": "2026-12-21 10:34",
+   "상세": {
+    "지원자격": "1. 간호사(외래지원부) - 단시간(4H)(1명)\r\nㅁ 간호사 면허증 소지자\r\n\r\n2. 간호사(외래지원부) - 상근(1명)\r\nㅁ 간호사 면허증 소지자\r\n\r\n3. 간호사(건강증진부) - 상근(1명)\r\nㅁ 간호사 면허증 소지자\r\n\r\n4. 간호사(건강증진부) - 단시간(4H)(1명)\r\nㅁ 간호사 면허증 소지자\r\n\r\n5. 간호사 또는 *보건직(물리치료사, 작업치료사, 사회복지사1급,영양사)(일차의료거점지원센터(T/F)) - 단시간(6H)(1명)\r\nㅁ [공통] 자동차운전면허 소지자로 운전가능자\r\nㅁ [직종별] 면허·자격증 소지 및 관련 경력 2년 이상인 자\r\n  ※ 간호사는 종합병원급 이상 경력 1년 이상 필요\r\n   * 직종별 세부 자격요건은 [직무설명자료] 반드시 참조\r\n\r\n6. 치과위생사(외래지원부) - 상근(1명)\r\nㅁ 치과위생사 면허증 소지자\r\n\r\n7. 방사선사(영상의학과) - 상근(교대)(1명)\r\nㅁ 방사선사 면허증 소지자\r\n\r\n8. 사무원(부서미정) - 상근(1명)\r\nㅁ 사무 관련 자격증 소지자로서 해당 업무 수행 가능자\r\n  ※ 자격증 : 컴퓨터활용능력 1·2급, 워드프로세서, e-test professional 3급이상, MOS Associate, Expert 또는 Master, 사무자동화기사(산업기사) 중 1개 이상\r\n  ※ 해당업무 : 원무, 기획, 인사, 회계, 총무, 구매 등 행정직 관련 직무\r\n\r\n9. 사무원(항생제사용관리센터(T/F)) - 상근(1명)\r\nㅁ 해당 업무(경리, 행정, 회계, 전산 업무 등) 수행 가능자 중 사무 관련 자격증 보유자\r\n  ※ 자격증 : 컴퓨터활용능력 1·2급, 워드프로세서, e-test professional 3급이상, MOS Associate, Expert 또는 Master, 사무자동화기사(산업기사) 중 1개 이상\r\n\r\n10. 약사(약제부) - 상근(1명)\r\nㅁ 약사면허증 소지자\r\n\r\n11. 간호조무사(병동간호부 등) - 3교대(1명)\r\nㅁ 간호조무사 자격증 소지자 또는 간호조무사 시험 합격증 소지자로서 임용전 간호조무사 자격증 취득이 가능한 자\r\n\r\n12. 진료접수(원무부) - 상근(1명)\r\nㅁ 해당 업무 수행 가능자 \r\n  ※ 해당업무 : 병원 업무 관련 일반 문의사항 응대 업무, 진료절차 안내 업무, 진료 예약 및 진료비 수납 업무 등\r\n\r\n13. 시설보안(총무부) - 3교대(1명)\r\nㅁ 일반 또는 특수경비원 신임교육 이수자\r\n  * 교육기간 유효 필수 … 한국경비협회 등 발행\r\n\r\n\r\n<공통 응시자격등 자세한 사항은 붙임 채용공고문 필수 참조>",
+    "전형절차": "ㅇ (1차) 서류심사 - 모집인원의 7배수, 자격요건 확인 및 직무능력중심 정량평가\r\nㅇ (최종) 면접심사(상황 및 경험 면접 등) 및 최종합격자 선발",
+    "우대사항": "* 우대조건 상이하므로 상세한 내용은 붙임 채용공고문 참조",
+    "우대조건": "* 우대조건 상이하므로 상세한 내용은 붙임 채용공고문 참조",
+    "첨부파일": [
+     {
+      "이름": "입사지원서(양식).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3094754",
+      "유형": "B"
+     },
+     {
+      "이름": "별첨 직무설명자료.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3094755",
+      "유형": "C"
+     },
+     {
+      "이름": "[별첨 1] 채용 관련 규정 및 법률.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3094756",
+      "유형": "Z"
+     },
+     {
+      "이름": "[별첨 2] 채용서류 반환청구서.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3094757",
+      "유형": "Z"
+     },
+     {
+      "이름": "붙임 2026년도 12월 기간제근로자 채용공고문.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3095521",
+      "유형": "A"
      }
     ]
    }
@@ -14949,7 +15001,7 @@
    "청년인턴": false,
    "신입": true,
    "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308210",
-   "기관원문": "https://klac.or.kr/#",
+   "기관원문": "https://klac.or.kr/notification/hireNotice/selectHireNoticeView.do?boardCode=241&contentId=AD_0000171736",
    "처음발견": "2026-12-21 06:53",
    "상세": {
     "지원자격": "◇ 공단 인사규칙 제34조(정년, 60세)에 해당되지 않는 자\r\n◇ 응시연령 : 18세 이상(2009. 12. 31. 이전 출생자)\r\n◇ 성별·학력 및 거주지 제한 없음  ",
