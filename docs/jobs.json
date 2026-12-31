@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 00:55",
- "count": 453,
+ "updated": "2026-12-31 10:01",
+ "count": 457,
  "jobs": [
   {
    "sn": 308181,
@@ -13220,6 +13220,68 @@
    }
   },
   {
+   "sn": 308535,
+   "기관명": "서울대학교치과병원",
+   "공고제목": "서울대학교치과병원 촉탁직(병동간호직, 사무직) 채용 공고",
+   "고용형태": "비정규직",
+   "채용구분": "신입+경력",
+   "근무지역": "서울",
+   "학력": "학력무관",
+   "직무분야": "보건.의료",
+   "채용인원": 2,
+   "대체인력": true,
+   "접수시작": "2026-12-31",
+   "접수마감": "2027-01-11",
+   "청년인턴": false,
+   "신입": true,
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308535",
+   "기관원문": "https://snudh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276744",
+   "처음발견": "2026-12-31 10:01",
+   "상세": {
+    "지원자격": "(병동간호직) 간호사 면허 소지자\r\n(사무직) 별도 제한 없음",
+    "전형절차": "1. 전형절차 : 서류전형, 면접전형\r\n2. 전형단계별 선발예정 배수 : 서류전형 7배수, 면접전형 최종합격자 선발예정\r\n3. 평가방법 : 서류전형(교육, 경력, 자격 등 종합적 평가), 면접전형(블라인드 평가)\r\n4. 보다 자세한 사항은 첨부파일의 채용공고문 참조",
+    "우대사항": "장애인등록증 소지자, 국가보훈대상자 가점 부여",
+    "우대조건": "장애인등록증 소지자, 국가보훈대상자",
+    "첨부파일": [
+     {
+      "이름": "채용공고(촉탁간호직(병동) 촉탁사무직).png",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097811",
+      "유형": "A"
+     },
+     {
+      "이름": "입사지원서 작성가이드 (일반직).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097812",
+      "유형": "B"
+     },
+     {
+      "이름": "직무기술서 촉탁직(병동간호직 사무직).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097813",
+      "유형": "C"
+     },
+     {
+      "이름": "블라인드 채용 서류전형 배점기준(2026).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097814",
+      "유형": "Z"
+     },
+     {
+      "이름": "블라인드 채용 위반사항 검토기준.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097815",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용서류 반환청구서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097816",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용 이의신청서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097817",
+      "유형": "Z"
+     }
+    ]
+   }
+  },
+  {
    "sn": 308429,
    "기관명": "서울올림픽기념국민체육진흥공단",
    "공고제목": "한국스포츠과학원 분석연구원(가·나급) 채용 공고 - 2027년 국가대표 현장밀착형 스포츠과학지원사업",
@@ -16459,6 +16521,187 @@
       "이름": "붙임. 직무기술서(간호직).pdf",
       "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097230",
       "유형": "C"
+     }
+    ]
+   }
+  },
+  {
+   "sn": 308534,
+   "기관명": "서울대학교치과병원",
+   "공고제목": "서울대학교치과병원 2027년 2차 상반기 정규직(운영지원직) 채용 공고",
+   "고용형태": "정규직",
+   "채용구분": "신입",
+   "근무지역": "서울",
+   "학력": "학력무관",
+   "직무분야": "보건.의료",
+   "채용인원": 1,
+   "대체인력": false,
+   "접수시작": "2026-12-31",
+   "접수마감": "2027-01-14",
+   "청년인턴": false,
+   "신입": true,
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308534",
+   "기관원문": "https://snudh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276741",
+   "처음발견": "2026-12-31 10:01",
+   "상세": {
+    "지원자격": "별도 자격제한 없음",
+    "전형절차": "1. 전형절차 : 서류전형, 1차 면접전형, 2차 면접전형\r\n2. 전형단계별 선발예정 배수 : 서류전형(제한없음), 1차 면접전형(미화 3배수, 시설·보안 5배수), 2차면접전형(1배수)\r\n3. 평가방법 : 서류전형, 면접전형(블라인드 평가)",
+    "우대사항": "우대사항 해당자 가점 부여",
+    "우대조건": "장애인, 국가보훈대상자",
+    "첨부파일": [
+     {
+      "이름": "채용공고(정규직 운영지원직(미화)).png",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097805",
+      "유형": "A"
+     },
+     {
+      "이름": "입사지원서 작성가이드 운영지원직.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097806",
+      "유형": "B"
+     },
+     {
+      "이름": "직무기술서(운영지원직 미화).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097807",
+      "유형": "C"
+     },
+     {
+      "이름": "블라인드 채용 위반사항 검토기준.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097808",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용서류 반환청구서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097809",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용 이의신청서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097810",
+      "유형": "Z"
+     }
+    ]
+   }
+  },
+  {
+   "sn": 308533,
+   "기관명": "서울대학교치과병원",
+   "공고제목": "서울대학교치과병원 2027년 2차 상반기 정규직(원무직) 채용 공고",
+   "고용형태": "정규직",
+   "채용구분": "신입+경력",
+   "근무지역": "서울",
+   "학력": "학력무관",
+   "직무분야": "보건.의료",
+   "채용인원": 1,
+   "대체인력": false,
+   "접수시작": "2026-12-31",
+   "접수마감": "2027-01-14",
+   "청년인턴": false,
+   "신입": true,
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308533",
+   "기관원문": "https://snudh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276740",
+   "처음발견": "2026-12-31 10:01",
+   "상세": {
+    "지원자격": "별도 자격제한 없음",
+    "전형절차": "1. 전형절차 : 서류전형, 1차 면접전형, 2차 면접전형\r\n2. 전형단계별 선발예정 배수 : 서류전형(7배수), 1차면접전형(5배수), 2차면접전형(1배수)\r\n3. 평가방법 : 서류전형, 면접전형(블라인드 평가)",
+    "우대사항": "우대사항 해당자 가점 부여",
+    "우대조건": "간호조무사 자격증 소지자 및 장애인, 국가보훈대상자",
+    "첨부파일": [
+     {
+      "이름": "채용공고(정규직 원무직(간호원무직)).png",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097798",
+      "유형": "A"
+     },
+     {
+      "이름": "입사지원서 작성가이드 원무직.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097799",
+      "유형": "B"
+     },
+     {
+      "이름": "직무기술서(원무직 간호원무직).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097800",
+      "유형": "C"
+     },
+     {
+      "이름": "블라인드 채용 서류전형 배점기준(2026).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097801",
+      "유형": "Z"
+     },
+     {
+      "이름": "블라인드 채용 위반사항 검토기준.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097802",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용서류 반환청구서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097803",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용 이의신청서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097804",
+      "유형": "Z"
+     }
+    ]
+   }
+  },
+  {
+   "sn": 308532,
+   "기관명": "서울대학교치과병원",
+   "공고제목": "서울대학교치과병원 2027년 2차 상반기 정규직(일반직) 채용 공고",
+   "고용형태": "정규직",
+   "채용구분": "신입+경력",
+   "근무지역": "서울",
+   "학력": "학력무관",
+   "직무분야": "보건.의료",
+   "채용인원": 1,
+   "대체인력": false,
+   "접수시작": "2026-12-31",
+   "접수마감": "2027-01-14",
+   "청년인턴": false,
+   "신입": true,
+   "잡알리오": "https://job.alio.go.kr/recruitview.do?idx=308532",
+   "기관원문": "https://snudh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276739",
+   "처음발견": "2026-12-31 10:01",
+   "상세": {
+    "지원자격": "(간호직) 간호사 면허 보유자",
+    "전형절차": "1. 전형절차 : 서류전형, 실무면접전형, 최종면접전형\r\n  - 최종면접전형 전 인적성검사 시행\r\n2. 전형단계별 선발예정 배수 : 서류전형 7배수, 실무면접전형 3배수, 최종합격자 선발예정\r\n3. 평가방법 : 서류전형(교육, 경력, 자격 등 종합적 평가), 실무면접 및 최종면접전형(블라인드 평가)\r\n4. 보다 자세한 사항은 첨부파일의 채용공고문 참조",
+    "우대사항": "장애인등록증 소지자, 국가보훈대상자 및 우대조건 해당자 가점 부여",
+    "우대조건": "장애인등록증 소지자, 국가보훈대상자",
+    "첨부파일": [
+     {
+      "이름": "채용공고(정규직 간호직(병동)).png",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097791",
+      "유형": "A"
+     },
+     {
+      "이름": "입사지원서 작성가이드 (일반직).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097792",
+      "유형": "B"
+     },
+     {
+      "이름": "직무기술서(간호직 병동 수술장).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097793",
+      "유형": "C"
+     },
+     {
+      "이름": "블라인드 채용 서류전형 배점기준(2026).pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097794",
+      "유형": "Z"
+     },
+     {
+      "이름": "블라인드 채용 위반사항 검토기준.pdf",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097795",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용서류 반환청구서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097796",
+      "유형": "Z"
+     },
+     {
+      "이름": "서울대학교치과병원 채용 이의신청서.hwp",
+      "주소": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3097797",
+      "유형": "Z"
      }
     ]
    }
